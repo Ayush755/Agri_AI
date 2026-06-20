@@ -1,6 +1,4 @@
-# ===========================
-# AgriAI Main Controller
-# ===========================
+
 
 from weather import get_weather
 from vision import detect_crop
@@ -55,9 +53,7 @@ def main():
     )
 
 
-    print("\n==============================")
-    print("      AGRIAI REPORT")
-    print("==============================")
+
 
     print(f"\nCrop : {crop_name}")
 
